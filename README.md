@@ -44,7 +44,7 @@ Search every member of the State Bar of Texas by bar card number, name, firm, ci
 
 - Endpoint: `GET https://api.dataguru.cc/api/v1/texas/attorneys`
 - Price: $0.001 per record returned ($1.00 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/texas-attorneys/
 - Documentation: https://dataguru.cc/documentation/texas-attorneys/
 
